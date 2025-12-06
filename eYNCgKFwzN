@@ -1,0 +1,11 @@
+import random
+
+actions = ["eat", "sleep", "study", "exercise"]
+time = ["morning", "afternoon", "evening"]
+days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+for i in range(10):
+    action = random.choice(actions)
+    timing = random.choice(time)
+    day = random.choice(days)
+    print(f"On {day} {timing}, I will {action}.")
